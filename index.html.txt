@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Page</title>
+</head>
+<body>
+    <h1>Akshaya A</h1>
+<p>IT Engineering Student</p>
+<p>Email: akshayameera2004@email.com</p>
+
+<h2>About Me</h2>
+<p>I am a beginner IT engineering student learning web development.</p>
+
+<h2>Skills</h2>
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Basic Java</li>
+</ul>
+
+<h2>Projects</h2>
+<p>Online Resume Website using HTML</p>
+
+<h2>Education</h2>
+<p>B.Tech – Information Technology</p>
+</body>
+</html>
+
